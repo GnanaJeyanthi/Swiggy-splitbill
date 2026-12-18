@@ -1,0 +1,31 @@
+{
+  "isPlaceholder": true,
+  "note": "Replace survey.json with real data before submitting.",
+  "sampleSize": 148,
+  "questions": [
+    {
+      "id": "q1",
+      "question": "How often do you skip ordering food at night because coordinating with friends is too much effort?",
+      "highlightPct": 72,
+      "highlightLabel": "skip ordering at least once a week"
+    },
+    {
+      "id": "q2",
+      "question": "What is your biggest pain point when ordering in a hostel group?",
+      "highlightPct": 68,
+      "highlightLabel": "say splitting delivery fees & chasing UPI payments"
+    },
+    {
+      "id": "q3",
+      "question": "During which hours do you most frequently order food on campus?",
+      "highlightPct": 64,
+      "highlightLabel": "order between 10 PM and 1 AM"
+    },
+    {
+      "id": "q4",
+      "question": "Would you order more often if your floor had a shared Table with automatic UPI splitting?",
+      "highlightPct": 81,
+      "highlightLabel": "say yes, especially during exam weeks"
+    }
+  ]
+}

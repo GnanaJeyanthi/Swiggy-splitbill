@@ -1,0 +1,98 @@
+[
+  {
+    "id": "rest-biryani",
+    "name": "Nizam Biryani House",
+    "cuisine": "Hyderabadi Biryani",
+    "rating": 4.4,
+    "eta": "24 mins",
+    "minOrder": 149,
+    "deliveryFee": 45,
+    "freeDeliveryAt": 399,
+    "discountAt": 500,
+    "discountPct": 15
+  },
+  {
+    "id": "rest-tiffin",
+    "name": "Udupi Tiffin Room",
+    "cuisine": "South Indian Tiffin",
+    "rating": 4.5,
+    "eta": "19 mins",
+    "minOrder": 99,
+    "deliveryFee": 35,
+    "freeDeliveryAt": 299,
+    "discountAt": 450,
+    "discountPct": 15
+  },
+  {
+    "id": "rest-chinese",
+    "name": "Wok & Street",
+    "cuisine": "Chinese Street Food",
+    "rating": 4.3,
+    "eta": "26 mins",
+    "minOrder": 129,
+    "deliveryFee": 40,
+    "freeDeliveryAt": 349,
+    "discountAt": 500,
+    "discountPct": 15
+  },
+  {
+    "id": "rest-dhaba",
+    "name": "Pind Highway Dhaba",
+    "cuisine": "North Indian Dhaba",
+    "rating": 4.2,
+    "eta": "28 mins",
+    "minOrder": 149,
+    "deliveryFee": 45,
+    "freeDeliveryAt": 399,
+    "discountAt": 550,
+    "discountPct": 15
+  },
+  {
+    "id": "rest-rolls",
+    "name": "Kathi Roll Junction",
+    "cuisine": "Rolls and Wraps",
+    "rating": 4.4,
+    "eta": "18 mins",
+    "minOrder": 99,
+    "deliveryFee": 35,
+    "freeDeliveryAt": 299,
+    "discountAt": 450,
+    "discountPct": 15
+  },
+  {
+    "id": "rest-pizza",
+    "name": "Oven & Crust Campus",
+    "cuisine": "Woodfired Pizza",
+    "rating": 4.3,
+    "eta": "29 mins",
+    "minOrder": 199,
+    "deliveryFee": 45,
+    "freeDeliveryAt": 449,
+    "discountAt": 600,
+    "discountPct": 15
+  },
+  {
+    "id": "rest-chai",
+    "name": "Night Owl Chai & Snacks",
+    "cuisine": "Chai, Coffee & Maggi",
+    "rating": 4.6,
+    "eta": "15 mins",
+    "minOrder": 79,
+    "deliveryFee": 30,
+    "freeDeliveryAt": 249,
+    "discountAt": 400,
+    "discountPct": 15
+  },
+  {
+    "id": "rest-desserts",
+    "name": "Sweet Tooth Hostel",
+    "cuisine": "Desserts & Shakes",
+    "rating": 4.5,
+    "eta": "20 mins",
+    "minOrder": 99,
+    "deliveryFee": 35,
+    "freeDeliveryAt": 299,
+    "discountAt": 450,
+    "discountPct": 15
+  }
+]

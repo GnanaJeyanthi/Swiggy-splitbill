@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: #2b2118;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Bricolage Grotesque', sans-serif;
+  }
+
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  a:focus-visible {
+    outline: 3px solid #2a4d9b;
+    outline-offset: 2px;
+  }
+}
+
+/* Warm kraft-paper / corkboard texture in pure CSS */
+.cork-board {
+  background-color: #eadcc7;
+  background-image:
+    radial-gradient(#d4c0a3 1px, transparent 1px),
+    radial-gradient(#dfd0b8 1px, #eadcc7 1px);
+  background-size: 24px 24px;
+  background-position: 0 0, 12px 12px;
+}
+
+/* Pinned paper chit */
+.paper-chit {
+  background-color: #fffdf7;
+  border: 1px solid #dfd0bc;
+  box-shadow: 3px 4px 0px rgba(43, 33, 24, 0.12);
+}
+
+/* Chai-stall chalkboard */
+.chalkboard {
+  background-color: #1e2420;
+  color: #f5f2eb;
+  border: 4px solid #5c432d;
+  box-shadow: 3px 5px 0px rgba(43, 33, 24, 0.22);
+}
+
+/* Rubber stamp */
+.rubber-stamp {
+  display: inline-block;
+  border: 2.5px solid currentColor;
+  padding: 2px 10px;
+  font-family: 'Bricolage Grotesque', sans-serif;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border-radius: 4px;
+  transform: rotate(-5deg);
+}
+
+@keyframes stampSlam {
+  0% {
+    opacity: 0;
+    transform: scale(1.6) rotate(-10deg);
+  }
+  70% {
+    opacity: 1;
+    transform: scale(0.95) rotate(-5deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(-5deg);
+  }
+}
+
+.stamp-slam {
+  animation: stampSlam 0.32s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Train-ticket style strip */
+.ticket-strip {
+  background-color: #fffdf7;
+  border: 1.5px dashed #b9a68e;
+  position: relative;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

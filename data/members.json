@@ -1,0 +1,14 @@
+[
+  { "id": "priya", "name": "Priya", "block": "Hostel C", "floor": "2nd", "veg": true, "budget": 180 },
+  { "id": "ravi", "name": "Ravi", "block": "Hostel C", "floor": "2nd", "veg": false, "budget": 220 },
+  { "id": "meera", "name": "Meera", "block": "Hostel C", "floor": "2nd", "veg": true, "budget": 150 },
+  { "id": "arjun", "name": "Arjun", "block": "Hostel C", "floor": "2nd", "veg": false, "budget": 240 },
+  { "id": "kabir", "name": "Kabir", "block": "Hostel A", "floor": "3rd", "veg": false, "budget": 200 },
+  { "id": "ananya", "name": "Ananya", "block": "Hostel A", "floor": "3rd", "veg": true, "budget": 160 },
+  { "id": "rohan", "name": "Rohan", "block": "Hostel B", "floor": "1st", "veg": false, "budget": 250 },
+  { "id": "sneha", "name": "Sneha", "block": "Hostel B", "floor": "1st", "veg": true, "budget": 130 },
+  { "id": "vikram", "name": "Vikram", "block": "Hostel C", "floor": "1st", "veg": false, "budget": 190 },
+  { "id": "tara", "name": "Tara", "block": "Hostel A", "floor": "2nd", "veg": true, "budget": 140 },
+  { "id": "dev", "name": "Dev", "block": "Hostel B", "floor": "3rd", "veg": false, "budget": 210 },
+  { "id": "nisha", "name": "Nisha", "block": "Hostel C", "floor": "3rd", "veg": true, "budget": 120 }
+]

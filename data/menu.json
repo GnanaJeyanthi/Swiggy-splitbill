@@ -1,0 +1,518 @@
+[
+  {
+    "id": 1,
+    "restaurantId": "rest-biryani",
+    "name": "Chicken Dum Biryani",
+    "price": 189,
+    "veg": false,
+    "tags": [
+      "shareable",
+      "late-night"
+    ],
+    "desc": "Slow-cooked basmati rice with spiced chicken"
+  },
+  {
+    "id": 2,
+    "restaurantId": "rest-biryani",
+    "name": "Paneer Tikka Biryani",
+    "price": 169,
+    "veg": true,
+    "tags": [
+      "budget"
+    ],
+    "desc": "Charred paneer cubes layered with saffron rice"
+  },
+  {
+    "id": 3,
+    "restaurantId": "rest-biryani",
+    "name": "Egg Masala Biryani",
+    "price": 139,
+    "veg": false,
+    "tags": [
+      "budget",
+      "late-night"
+    ],
+    "desc": "Two boiled eggs tossed in Hyderabadi masala"
+  },
+  {
+    "id": 4,
+    "restaurantId": "rest-biryani",
+    "name": "Chicken 65 (6 pc)",
+    "price": 149,
+    "veg": false,
+    "tags": [
+      "shareable"
+    ],
+    "desc": "Crispy curry-leaf tossed chicken bites"
+  },
+  {
+    "id": 5,
+    "restaurantId": "rest-biryani",
+    "name": "Double Ka Meetha",
+    "price": 69,
+    "veg": true,
+    "tags": [
+      "budget"
+    ],
+    "desc": "Warm bread pudding soaked in saffron syrup"
+  },
+  {
+    "id": 6,
+    "restaurantId": "rest-biryani",
+    "name": "Mirchi Ka Salan & Raita",
+    "price": 49,
+    "veg": true,
+    "tags": [
+      "budget"
+    ],
+    "desc": "Extra gravy and cooling onion raita"
+  },
+  {
+    "id": 7,
+    "restaurantId": "rest-tiffin",
+    "name": "Ghee Roast Masala Dosa",
+    "price": 109,
+    "veg": true,
+    "tags": [
+      "budget",
+      "late-night"
+    ],
+    "desc": "Crisp dosa with spiced potato filling"
+  },
+  {
+    "id": 8,
+    "restaurantId": "rest-tiffin",
+    "name": "Idli Vada Combo (3+1)",
+    "price": 79,
+    "veg": true,
+    "tags": [
+      "budget"
+    ],
+    "desc": "Steamed idlis with crispy medu vada"
+  },
+  {
+    "id": 9,
+    "restaurantId": "rest-tiffin",
+    "name": "Podi Onion Uttapam",
+    "price": 119,
+    "veg": true,
+    "tags": [
+      "budget"
+    ],
+    "desc": "Thick rice pancake topped with gun-powder podi"
+  },
+  {
+    "id": 10,
+    "restaurantId": "rest-tiffin",
+    "name": "Filter Coffee Flask (250ml)",
+    "price": 89,
+    "veg": true,
+    "tags": [
+      "exam-week",
+      "late-night"
+    ],
+    "desc": "Strong degree filter coffee for 2"
+  },
+  {
+    "id": 11,
+    "restaurantId": "rest-tiffin",
+    "name": "Rava Kesari Bath",
+    "price": 59,
+    "veg": true,
+    "tags": [
+      "budget"
+    ],
+    "desc": "Warm semolina sweet with cashews"
+  },
+  {
+    "id": 12,
+    "restaurantId": "rest-chinese",
+    "name": "Veg Burnt Garlic Fried Rice",
+    "price": 129,
+    "veg": true,
+    "tags": [
+      "budget",
+      "shareable"
+    ],
+    "desc": "Wok-tossed rice with crispy garlic"
+  },
+  {
+    "id": 13,
+    "restaurantId": "rest-chinese",
+    "name": "Chilli Chicken Dry",
+    "price": 169,
+    "veg": false,
+    "tags": [
+      "shareable",
+      "late-night"
+    ],
+    "desc": "Spicy Indo-Chinese chicken with bell peppers"
+  },
+  {
+    "id": 14,
+    "restaurantId": "rest-chinese",
+    "name": "Steamed Paneer Momos (8 pc)",
+    "price": 109,
+    "veg": true,
+    "tags": [
+      "exam-week",
+      "shareable"
+    ],
+    "desc": "Served with fiery red chilli chutney"
+  },
+  {
+    "id": 15,
+    "restaurantId": "rest-chinese",
+    "name": "Chicken Hakka Noodles",
+    "price": 149,
+    "veg": false,
+    "tags": [
+      "late-night"
+    ],
+    "desc": "Street-style smoky noodles"
+  },
+  {
+    "id": 16,
+    "restaurantId": "rest-chinese",
+    "name": "Veg Manchurian Gravy",
+    "price": 119,
+    "veg": true,
+    "tags": [
+      "shareable"
+    ],
+    "desc": "Crispy veg balls in soy-garlic sauce"
+  },
+  {
+    "id": 17,
+    "restaurantId": "rest-chinese",
+    "name": "Study Group Momo Platter (16 pc)",
+    "price": 199,
+    "veg": true,
+    "tags": [
+      "exam-week",
+      "shareable"
+    ],
+    "desc": "Mix of steamed and pan-tossed momos"
+  },
+  {
+    "id": 18,
+    "restaurantId": "rest-dhaba",
+    "name": "Paneer Butter Masala + 2 Naan",
+    "price": 179,
+    "veg": true,
+    "tags": [
+      "budget"
+    ],
+    "desc": "Creamy tomato gravy with butter naan"
+  },
+  {
+    "id": 19,
+    "restaurantId": "rest-dhaba",
+    "name": "Dal Makhani Bowl",
+    "price": 139,
+    "veg": true,
+    "tags": [
+      "budget"
+    ],
+    "desc": "Slow-simmered black lentils with jeera rice"
+  },
+  {
+    "id": 20,
+    "restaurantId": "rest-dhaba",
+    "name": "Butter Chicken Boneless",
+    "price": 219,
+    "veg": false,
+    "tags": [
+      "shareable"
+    ],
+    "desc": "Rich tandoori chicken in makhani gravy"
+  },
+  {
+    "id": 21,
+    "restaurantId": "rest-dhaba",
+    "name": "Aloo Paratha (2 pc) + Curd",
+    "price": 99,
+    "veg": true,
+    "tags": [
+      "budget",
+      "late-night"
+    ],
+    "desc": "Stuffed whole-wheat parathas with pickle"
+  },
+  {
+    "id": 22,
+    "restaurantId": "rest-dhaba",
+    "name": "Tandoori Roti Basket (4 pc)",
+    "price": 79,
+    "veg": true,
+    "tags": [
+      "shareable"
+    ],
+    "desc": "Hot clay-oven rotis for the table"
+  },
+  {
+    "id": 23,
+    "restaurantId": "rest-rolls",
+    "name": "Double Egg Cheese Roll",
+    "price": 89,
+    "veg": false,
+    "tags": [
+      "late-night",
+      "exam-week"
+    ],
+    "desc": "Flaky paratha wrapped with double egg"
+  },
+  {
+    "id": 24,
+    "restaurantId": "rest-rolls",
+    "name": "Paneer Tikka Kathi Roll",
+    "price": 119,
+    "veg": true,
+    "tags": [
+      "late-night"
+    ],
+    "desc": "Smoky paneer with mint chutney"
+  },
+  {
+    "id": 25,
+    "restaurantId": "rest-rolls",
+    "name": "Chicken Bhuna Wrap",
+    "price": 139,
+    "veg": false,
+    "tags": [
+      "late-night"
+    ],
+    "desc": "Spiced shredded chicken in roomali wrap"
+  },
+  {
+    "id": 26,
+    "restaurantId": "rest-rolls",
+    "name": "Crispy Aloo Patty Roll",
+    "price": 69,
+    "veg": true,
+    "tags": [
+      "budget"
+    ],
+    "desc": "Crunchy potato patty with tangy mayo"
+  },
+  {
+    "id": 27,
+    "restaurantId": "rest-rolls",
+    "name": "Peri Peri Masala Fries",
+    "price": 89,
+    "veg": true,
+    "tags": [
+      "shareable",
+      "exam-week"
+    ],
+    "desc": "Crisp fries dusted with peri-peri"
+  },
+  {
+    "id": 28,
+    "restaurantId": "rest-pizza",
+    "name": "Margherita Personal (7 in)",
+    "price": 139,
+    "veg": true,
+    "tags": [
+      "budget"
+    ],
+    "desc": "Fresh basil and mozzarella"
+  },
+  {
+    "id": 29,
+    "restaurantId": "rest-pizza",
+    "name": "Peppy Paneer Pizza (10 in)",
+    "price": 249,
+    "veg": true,
+    "tags": [
+      "shareable"
+    ],
+    "desc": "Capsicum, red paprika and spiced paneer"
+  },
+  {
+    "id": 30,
+    "restaurantId": "rest-pizza",
+    "name": "Smoked Chicken BBQ (10 in)",
+    "price": 259,
+    "veg": false,
+    "tags": [
+      "shareable",
+      "late-night"
+    ],
+    "desc": "BBQ chicken with caramelized onions"
+  },
+  {
+    "id": 31,
+    "restaurantId": "rest-pizza",
+    "name": "Cheesy Garlic Bread (4 pc)",
+    "price": 99,
+    "veg": true,
+    "tags": [
+      "shareable",
+      "exam-week"
+    ],
+    "desc": "Toasted baguette with herb butter"
+  },
+  {
+    "id": 32,
+    "restaurantId": "rest-pizza",
+    "name": "Choco Lava Cup",
+    "price": 79,
+    "veg": true,
+    "tags": [
+      "budget"
+    ],
+    "desc": "Warm molten chocolate cake"
+  },
+  {
+    "id": 33,
+    "restaurantId": "rest-chai",
+    "name": "Midnight Masala Maggi",
+    "price": 59,
+    "veg": true,
+    "tags": [
+      "exam-week",
+      "late-night",
+      "budget"
+    ],
+    "desc": "Classic hostel-style double masala Maggi"
+  },
+  {
+    "id": 34,
+    "restaurantId": "rest-chai",
+    "name": "Strong Filter Cold Coffee",
+    "price": 69,
+    "veg": true,
+    "tags": [
+      "exam-week",
+      "late-night"
+    ],
+    "desc": "Chilled espresso-style cold coffee"
+  },
+  {
+    "id": 35,
+    "restaurantId": "rest-chai",
+    "name": "2AM Espresso Shot (Double)",
+    "price": 79,
+    "veg": true,
+    "tags": [
+      "exam-week",
+      "late-night"
+    ],
+    "desc": "Pure caffeine kick for all-nighters"
+  },
+  {
+    "id": 36,
+    "restaurantId": "rest-chai",
+    "name": "Adrak Chai Flask (4 cups)",
+    "price": 99,
+    "veg": true,
+    "tags": [
+      "exam-week",
+      "shareable"
+    ],
+    "desc": "Hot ginger tea for the study group"
+  },
+  {
+    "id": 37,
+    "restaurantId": "rest-chai",
+    "name": "Bun Maska & Jam",
+    "price": 45,
+    "veg": true,
+    "tags": [
+      "budget",
+      "late-night"
+    ],
+    "desc": "Soft toasted bun with salted butter"
+  },
+  {
+    "id": 38,
+    "restaurantId": "rest-chai",
+    "name": "Exam Survival Combo (Coffee + Maggi)",
+    "price": 119,
+    "veg": true,
+    "tags": [
+      "exam-week",
+      "late-night"
+    ],
+    "desc": "Cold coffee + masala Maggi"
+  },
+  {
+    "id": 39,
+    "restaurantId": "rest-chai",
+    "name": "Cheese Corn Sandwich",
+    "price": 85,
+    "veg": true,
+    "tags": [
+      "budget",
+      "exam-week"
+    ],
+    "desc": "Grilled 3-layer sandwich"
+  },
+  {
+    "id": 40,
+    "restaurantId": "rest-desserts",
+    "name": "Gulab Jamun (2 pc)",
+    "price": 49,
+    "veg": true,
+    "tags": [
+      "budget"
+    ],
+    "desc": "Warm khoya dumplings in syrup"
+  },
+  {
+    "id": 41,
+    "restaurantId": "rest-desserts",
+    "name": "Belgian Dark Chocolate Shake",
+    "price": 129,
+    "veg": true,
+    "tags": [
+      "late-night"
+    ],
+    "desc": "Thick cold-blended shake"
+  },
+  {
+    "id": 42,
+    "restaurantId": "rest-desserts",
+    "name": "Brownie Fudge Sundae",
+    "price": 149,
+    "veg": true,
+    "tags": [
+      "shareable"
+    ],
+    "desc": "Warm walnut brownie with vanilla scoop"
+  },
+  {
+    "id": 43,
+    "restaurantId": "rest-desserts",
+    "name": "Oreo Crumble Jar",
+    "price": 119,
+    "veg": true,
+    "tags": [
+      "late-night"
+    ],
+    "desc": "Layered chocolate mousse jar"
+  },
+  {
+    "id": 44,
+    "restaurantId": "rest-desserts",
+    "name": "Mango Lassi (300ml)",
+    "price": 79,
+    "veg": true,
+    "tags": [
+      "budget"
+    ],
+    "desc": "Chilled Alphonso mango yogurt drink"
+  },
+  {
+    "id": 45,
+    "restaurantId": "rest-desserts",
+    "name": "Hostel Celebration Pack (4 Brownies)",
+    "price": 239,
+    "veg": true,
+    "tags": [
+      "shareable"
+    ],
+    "desc": "Four fudge brownies for birthday tables"
+  }
+]

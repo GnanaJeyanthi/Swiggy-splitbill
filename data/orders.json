@@ -1,0 +1,1618 @@
+[
+  {
+    "orderId": "SB-100400",
+    "timestamp": "2026-11-27T22:46:00.000Z",
+    "hour": 22,
+    "isExamWeek": false,
+    "tableSize": 4,
+    "restaurantId": "rest-chinese",
+    "items": [
+      {
+        "id": 13,
+        "name": "Chilli Chicken Dry",
+        "price": 169,
+        "qty": 1
+      },
+      {
+        "id": 17,
+        "name": "Study Group Momo Platter (16 pc)",
+        "price": 199,
+        "qty": 1
+      },
+      {
+        "id": 12,
+        "name": "Veg Burnt Garlic Fried Rice",
+        "price": 129,
+        "qty": 1
+      },
+      {
+        "id": 17,
+        "name": "Study Group Momo Platter (16 pc)",
+        "price": 199,
+        "qty": 1
+      }
+    ],
+    "subtotal": 696,
+    "deliveryFee": 0,
+    "discount": 104,
+    "total": 592
+  },
+  {
+    "orderId": "SB-100401",
+    "timestamp": "2026-11-10T20:41:00.000Z",
+    "hour": 20,
+    "isExamWeek": false,
+    "tableSize": 5,
+    "restaurantId": "rest-tiffin",
+    "items": [
+      {
+        "id": 11,
+        "name": "Rava Kesari Bath",
+        "price": 59,
+        "qty": 1
+      },
+      {
+        "id": 10,
+        "name": "Filter Coffee Flask (250ml)",
+        "price": 89,
+        "qty": 1
+      },
+      {
+        "id": 10,
+        "name": "Filter Coffee Flask (250ml)",
+        "price": 89,
+        "qty": 1
+      },
+      {
+        "id": 7,
+        "name": "Ghee Roast Masala Dosa",
+        "price": 109,
+        "qty": 1
+      },
+      {
+        "id": 7,
+        "name": "Ghee Roast Masala Dosa",
+        "price": 109,
+        "qty": 1
+      }
+    ],
+    "subtotal": 455,
+    "deliveryFee": 0,
+    "discount": 68,
+    "total": 387
+  },
+  {
+    "orderId": "SB-100402",
+    "timestamp": "2026-11-28T21:17:00.000Z",
+    "hour": 21,
+    "isExamWeek": false,
+    "tableSize": 6,
+    "restaurantId": "rest-rolls",
+    "items": [
+      {
+        "id": 27,
+        "name": "Peri Peri Masala Fries",
+        "price": 89,
+        "qty": 1
+      },
+      {
+        "id": 26,
+        "name": "Crispy Aloo Patty Roll",
+        "price": 69,
+        "qty": 1
+      },
+      {
+        "id": 27,
+        "name": "Peri Peri Masala Fries",
+        "price": 89,
+        "qty": 1
+      },
+      {
+        "id": 24,
+        "name": "Paneer Tikka Kathi Roll",
+        "price": 119,
+        "qty": 1
+      },
+      {
+        "id": 26,
+        "name": "Crispy Aloo Patty Roll",
+        "price": 69,
+        "qty": 1
+      },
+      {
+        "id": 24,
+        "name": "Paneer Tikka Kathi Roll",
+        "price": 119,
+        "qty": 1
+      }
+    ],
+    "subtotal": 554,
+    "deliveryFee": 0,
+    "discount": 83,
+    "total": 471
+  },
+  {
+    "orderId": "SB-100403",
+    "timestamp": "2026-11-07T22:06:00.000Z",
+    "hour": 22,
+    "isExamWeek": false,
+    "tableSize": 5,
+    "restaurantId": "rest-pizza",
+    "items": [
+      {
+        "id": 28,
+        "name": "Margherita Personal (7 in)",
+        "price": 139,
+        "qty": 1
+      },
+      {
+        "id": 28,
+        "name": "Margherita Personal (7 in)",
+        "price": 139,
+        "qty": 1
+      },
+      {
+        "id": 32,
+        "name": "Choco Lava Cup",
+        "price": 79,
+        "qty": 1
+      },
+      {
+        "id": 31,
+        "name": "Cheesy Garlic Bread (4 pc)",
+        "price": 99,
+        "qty": 1
+      },
+      {
+        "id": 28,
+        "name": "Margherita Personal (7 in)",
+        "price": 139,
+        "qty": 1
+      }
+    ],
+    "subtotal": 595,
+    "deliveryFee": 0,
+    "discount": 89,
+    "total": 506
+  },
+  {
+    "orderId": "SB-100404",
+    "timestamp": "2026-12-05T00:23:00.000Z",
+    "hour": 0,
+    "isExamWeek": false,
+    "tableSize": 5,
+    "restaurantId": "rest-tiffin",
+    "items": [
+      {
+        "id": 11,
+        "name": "Rava Kesari Bath",
+        "price": 59,
+        "qty": 1
+      },
+      {
+        "id": 10,
+        "name": "Filter Coffee Flask (250ml)",
+        "price": 89,
+        "qty": 1
+      },
+      {
+        "id": 11,
+        "name": "Rava Kesari Bath",
+        "price": 59,
+        "qty": 1
+      },
+      {
+        "id": 9,
+        "name": "Podi Onion Uttapam",
+        "price": 119,
+        "qty": 1
+      },
+      {
+        "id": 9,
+        "name": "Podi Onion Uttapam",
+        "price": 119,
+        "qty": 1
+      }
+    ],
+    "subtotal": 445,
+    "deliveryFee": 0,
+    "discount": 0,
+    "total": 445
+  },
+  {
+    "orderId": "SB-100405",
+    "timestamp": "2026-11-24T22:35:00.000Z",
+    "hour": 22,
+    "isExamWeek": false,
+    "tableSize": 5,
+    "restaurantId": "rest-rolls",
+    "items": [
+      {
+        "id": 27,
+        "name": "Peri Peri Masala Fries",
+        "price": 89,
+        "qty": 1
+      },
+      {
+        "id": 25,
+        "name": "Chicken Bhuna Wrap",
+        "price": 139,
+        "qty": 1
+      },
+      {
+        "id": 26,
+        "name": "Crispy Aloo Patty Roll",
+        "price": 69,
+        "qty": 1
+      },
+      {
+        "id": 26,
+        "name": "Crispy Aloo Patty Roll",
+        "price": 69,
+        "qty": 1
+      },
+      {
+        "id": 24,
+        "name": "Paneer Tikka Kathi Roll",
+        "price": 119,
+        "qty": 1
+      }
+    ],
+    "subtotal": 485,
+    "deliveryFee": 0,
+    "discount": 73,
+    "total": 412
+  },
+  {
+    "orderId": "SB-100406",
+    "timestamp": "2026-12-17T23:13:00.000Z",
+    "hour": 23,
+    "isExamWeek": true,
+    "tableSize": 5,
+    "restaurantId": "rest-chai",
+    "items": [
+      {
+        "id": 34,
+        "name": "Strong Filter Cold Coffee",
+        "price": 69,
+        "qty": 1
+      },
+      {
+        "id": 38,
+        "name": "Exam Survival Combo (Coffee + Maggi)",
+        "price": 119,
+        "qty": 1
+      },
+      {
+        "id": 36,
+        "name": "Adrak Chai Flask (4 cups)",
+        "price": 99,
+        "qty": 1
+      },
+      {
+        "id": 35,
+        "name": "2AM Espresso Shot (Double)",
+        "price": 79,
+        "qty": 1
+      },
+      {
+        "id": 35,
+        "name": "2AM Espresso Shot (Double)",
+        "price": 79,
+        "qty": 1
+      }
+    ],
+    "subtotal": 445,
+    "deliveryFee": 0,
+    "discount": 0,
+    "total": 445
+  },
+  {
+    "orderId": "SB-100407",
+    "timestamp": "2026-12-06T22:14:00.000Z",
+    "hour": 22,
+    "isExamWeek": false,
+    "tableSize": 4,
+    "restaurantId": "rest-tiffin",
+    "items": [
+      {
+        "id": 11,
+        "name": "Rava Kesari Bath",
+        "price": 59,
+        "qty": 1
+      },
+      {
+        "id": 8,
+        "name": "Idli Vada Combo (3+1)",
+        "price": 79,
+        "qty": 1
+      },
+      {
+        "id": 8,
+        "name": "Idli Vada Combo (3+1)",
+        "price": 79,
+        "qty": 1
+      },
+      {
+        "id": 8,
+        "name": "Idli Vada Combo (3+1)",
+        "price": 79,
+        "qty": 1
+      }
+    ],
+    "subtotal": 296,
+    "deliveryFee": 40,
+    "discount": 0,
+    "total": 336
+  },
+  {
+    "orderId": "SB-100408",
+    "timestamp": "2026-11-17T22:52:00.000Z",
+    "hour": 22,
+    "isExamWeek": true,
+    "tableSize": 4,
+    "restaurantId": "rest-pizza",
+    "items": [
+      {
+        "id": 32,
+        "name": "Choco Lava Cup",
+        "price": 79,
+        "qty": 1
+      },
+      {
+        "id": 28,
+        "name": "Margherita Personal (7 in)",
+        "price": 139,
+        "qty": 1
+      },
+      {
+        "id": 28,
+        "name": "Margherita Personal (7 in)",
+        "price": 139,
+        "qty": 1
+      },
+      {
+        "id": 29,
+        "name": "Peppy Paneer Pizza (10 in)",
+        "price": 249,
+        "qty": 1
+      }
+    ],
+    "subtotal": 606,
+    "deliveryFee": 0,
+    "discount": 91,
+    "total": 515
+  },
+  {
+    "orderId": "SB-100409",
+    "timestamp": "2026-12-12T00:45:00.000Z",
+    "hour": 0,
+    "isExamWeek": true,
+    "tableSize": 5,
+    "restaurantId": "rest-chai",
+    "items": [
+      {
+        "id": 37,
+        "name": "Bun Maska & Jam",
+        "price": 45,
+        "qty": 1
+      },
+      {
+        "id": 37,
+        "name": "Bun Maska & Jam",
+        "price": 45,
+        "qty": 1
+      },
+      {
+        "id": 34,
+        "name": "Strong Filter Cold Coffee",
+        "price": 69,
+        "qty": 1
+      },
+      {
+        "id": 39,
+        "name": "Cheese Corn Sandwich",
+        "price": 85,
+        "qty": 1
+      },
+      {
+        "id": 39,
+        "name": "Cheese Corn Sandwich",
+        "price": 85,
+        "qty": 1
+      }
+    ],
+    "subtotal": 329,
+    "deliveryFee": 40,
+    "discount": 0,
+    "total": 369
+  },
+  {
+    "orderId": "SB-100410",
+    "timestamp": "2026-12-04T23:29:00.000Z",
+    "hour": 23,
+    "isExamWeek": false,
+    "tableSize": 4,
+    "restaurantId": "rest-desserts",
+    "items": [
+      {
+        "id": 42,
+        "name": "Brownie Fudge Sundae",
+        "price": 149,
+        "qty": 1
+      },
+      {
+        "id": 40,
+        "name": "Gulab Jamun (2 pc)",
+        "price": 49,
+        "qty": 1
+      },
+      {
+        "id": 44,
+        "name": "Mango Lassi (300ml)",
+        "price": 79,
+        "qty": 1
+      },
+      {
+        "id": 40,
+        "name": "Gulab Jamun (2 pc)",
+        "price": 49,
+        "qty": 1
+      }
+    ],
+    "subtotal": 326,
+    "deliveryFee": 40,
+    "discount": 0,
+    "total": 366
+  },
+  {
+    "orderId": "SB-100411",
+    "timestamp": "2026-11-25T23:21:00.000Z",
+    "hour": 23,
+    "isExamWeek": false,
+    "tableSize": 4,
+    "restaurantId": "rest-pizza",
+    "items": [
+      {
+        "id": 32,
+        "name": "Choco Lava Cup",
+        "price": 79,
+        "qty": 1
+      },
+      {
+        "id": 30,
+        "name": "Smoked Chicken BBQ (10 in)",
+        "price": 259,
+        "qty": 1
+      },
+      {
+        "id": 30,
+        "name": "Smoked Chicken BBQ (10 in)",
+        "price": 259,
+        "qty": 1
+      },
+      {
+        "id": 31,
+        "name": "Cheesy Garlic Bread (4 pc)",
+        "price": 99,
+        "qty": 1
+      }
+    ],
+    "subtotal": 696,
+    "deliveryFee": 0,
+    "discount": 104,
+    "total": 592
+  },
+  {
+    "orderId": "SB-100412",
+    "timestamp": "2026-11-12T20:36:00.000Z",
+    "hour": 20,
+    "isExamWeek": false,
+    "tableSize": 3,
+    "restaurantId": "rest-desserts",
+    "items": [
+      {
+        "id": 40,
+        "name": "Gulab Jamun (2 pc)",
+        "price": 49,
+        "qty": 1
+      },
+      {
+        "id": 41,
+        "name": "Belgian Dark Chocolate Shake",
+        "price": 129,
+        "qty": 1
+      },
+      {
+        "id": 42,
+        "name": "Brownie Fudge Sundae",
+        "price": 149,
+        "qty": 1
+      }
+    ],
+    "subtotal": 327,
+    "deliveryFee": 40,
+    "discount": 0,
+    "total": 367
+  },
+  {
+    "orderId": "SB-100413",
+    "timestamp": "2026-11-18T23:02:00.000Z",
+    "hour": 23,
+    "isExamWeek": true,
+    "tableSize": 3,
+    "restaurantId": "rest-chai",
+    "items": [
+      {
+        "id": 33,
+        "name": "Midnight Masala Maggi",
+        "price": 59,
+        "qty": 1
+      },
+      {
+        "id": 39,
+        "name": "Cheese Corn Sandwich",
+        "price": 85,
+        "qty": 1
+      },
+      {
+        "id": 39,
+        "name": "Cheese Corn Sandwich",
+        "price": 85,
+        "qty": 1
+      }
+    ],
+    "subtotal": 229,
+    "deliveryFee": 40,
+    "discount": 0,
+    "total": 269
+  },
+  {
+    "orderId": "SB-100414",
+    "timestamp": "2026-11-30T00:31:00.000Z",
+    "hour": 0,
+    "isExamWeek": false,
+    "tableSize": 5,
+    "restaurantId": "rest-rolls",
+    "items": [
+      {
+        "id": 26,
+        "name": "Crispy Aloo Patty Roll",
+        "price": 69,
+        "qty": 1
+      },
+      {
+        "id": 27,
+        "name": "Peri Peri Masala Fries",
+        "price": 89,
+        "qty": 1
+      },
+      {
+        "id": 27,
+        "name": "Peri Peri Masala Fries",
+        "price": 89,
+        "qty": 1
+      },
+      {
+        "id": 23,
+        "name": "Double Egg Cheese Roll",
+        "price": 89,
+        "qty": 1
+      },
+      {
+        "id": 23,
+        "name": "Double Egg Cheese Roll",
+        "price": 89,
+        "qty": 1
+      }
+    ],
+    "subtotal": 425,
+    "deliveryFee": 0,
+    "discount": 0,
+    "total": 425
+  },
+  {
+    "orderId": "SB-100415",
+    "timestamp": "2026-11-22T00:21:00.000Z",
+    "hour": 0,
+    "isExamWeek": false,
+    "tableSize": 4,
+    "restaurantId": "rest-desserts",
+    "items": [
+      {
+        "id": 44,
+        "name": "Mango Lassi (300ml)",
+        "price": 79,
+        "qty": 1
+      },
+      {
+        "id": 44,
+        "name": "Mango Lassi (300ml)",
+        "price": 79,
+        "qty": 1
+      },
+      {
+        "id": 42,
+        "name": "Brownie Fudge Sundae",
+        "price": 149,
+        "qty": 1
+      },
+      {
+        "id": 42,
+        "name": "Brownie Fudge Sundae",
+        "price": 149,
+        "qty": 1
+      }
+    ],
+    "subtotal": 456,
+    "deliveryFee": 0,
+    "discount": 68,
+    "total": 388
+  },
+  {
+    "orderId": "SB-100416",
+    "timestamp": "2026-12-12T23:39:00.000Z",
+    "hour": 23,
+    "isExamWeek": true,
+    "tableSize": 5,
+    "restaurantId": "rest-rolls",
+    "items": [
+      {
+        "id": 23,
+        "name": "Double Egg Cheese Roll",
+        "price": 89,
+        "qty": 1
+      },
+      {
+        "id": 26,
+        "name": "Crispy Aloo Patty Roll",
+        "price": 69,
+        "qty": 1
+      },
+      {
+        "id": 27,
+        "name": "Peri Peri Masala Fries",
+        "price": 89,
+        "qty": 1
+      },
+      {
+        "id": 23,
+        "name": "Double Egg Cheese Roll",
+        "price": 89,
+        "qty": 1
+      },
+      {
+        "id": 26,
+        "name": "Crispy Aloo Patty Roll",
+        "price": 69,
+        "qty": 1
+      }
+    ],
+    "subtotal": 405,
+    "deliveryFee": 0,
+    "discount": 0,
+    "total": 405
+  },
+  {
+    "orderId": "SB-100417",
+    "timestamp": "2026-11-20T20:06:00.000Z",
+    "hour": 20,
+    "isExamWeek": true,
+    "tableSize": 5,
+    "restaurantId": "rest-pizza",
+    "items": [
+      {
+        "id": 29,
+        "name": "Peppy Paneer Pizza (10 in)",
+        "price": 249,
+        "qty": 1
+      },
+      {
+        "id": 30,
+        "name": "Smoked Chicken BBQ (10 in)",
+        "price": 259,
+        "qty": 1
+      },
+      {
+        "id": 30,
+        "name": "Smoked Chicken BBQ (10 in)",
+        "price": 259,
+        "qty": 1
+      },
+      {
+        "id": 32,
+        "name": "Choco Lava Cup",
+        "price": 79,
+        "qty": 1
+      },
+      {
+        "id": 29,
+        "name": "Peppy Paneer Pizza (10 in)",
+        "price": 249,
+        "qty": 1
+      }
+    ],
+    "subtotal": 1095,
+    "deliveryFee": 0,
+    "discount": 164,
+    "total": 931
+  },
+  {
+    "orderId": "SB-100418",
+    "timestamp": "2026-12-14T01:10:00.000Z",
+    "hour": 1,
+    "isExamWeek": true,
+    "tableSize": 6,
+    "restaurantId": "rest-desserts",
+    "items": [
+      {
+        "id": 44,
+        "name": "Mango Lassi (300ml)",
+        "price": 79,
+        "qty": 1
+      },
+      {
+        "id": 41,
+        "name": "Belgian Dark Chocolate Shake",
+        "price": 129,
+        "qty": 1
+      },
+      {
+        "id": 42,
+        "name": "Brownie Fudge Sundae",
+        "price": 149,
+        "qty": 1
+      },
+      {
+        "id": 44,
+        "name": "Mango Lassi (300ml)",
+        "price": 79,
+        "qty": 1
+      },
+      {
+        "id": 40,
+        "name": "Gulab Jamun (2 pc)",
+        "price": 49,
+        "qty": 1
+      },
+      {
+        "id": 42,
+        "name": "Brownie Fudge Sundae",
+        "price": 149,
+        "qty": 1
+      }
+    ],
+    "subtotal": 634,
+    "deliveryFee": 0,
+    "discount": 95,
+    "total": 539
+  },
+  {
+    "orderId": "SB-100419",
+    "timestamp": "2026-11-19T21:23:00.000Z",
+    "hour": 21,
+    "isExamWeek": true,
+    "tableSize": 4,
+    "restaurantId": "rest-biryani",
+    "items": [
+      {
+        "id": 6,
+        "name": "Mirchi Ka Salan & Raita",
+        "price": 49,
+        "qty": 1
+      },
+      {
+        "id": 6,
+        "name": "Mirchi Ka Salan & Raita",
+        "price": 49,
+        "qty": 1
+      },
+      {
+        "id": 5,
+        "name": "Double Ka Meetha",
+        "price": 69,
+        "qty": 1
+      },
+      {
+        "id": 5,
+        "name": "Double Ka Meetha",
+        "price": 69,
+        "qty": 1
+      }
+    ],
+    "subtotal": 236,
+    "deliveryFee": 40,
+    "discount": 0,
+    "total": 276
+  },
+  {
+    "orderId": "SB-100420",
+    "timestamp": "2026-11-27T01:43:00.000Z",
+    "hour": 1,
+    "isExamWeek": false,
+    "tableSize": 5,
+    "restaurantId": "rest-chai",
+    "items": [
+      {
+        "id": 39,
+        "name": "Cheese Corn Sandwich",
+        "price": 85,
+        "qty": 1
+      },
+      {
+        "id": 36,
+        "name": "Adrak Chai Flask (4 cups)",
+        "price": 99,
+        "qty": 1
+      },
+      {
+        "id": 34,
+        "name": "Strong Filter Cold Coffee",
+        "price": 69,
+        "qty": 1
+      },
+      {
+        "id": 39,
+        "name": "Cheese Corn Sandwich",
+        "price": 85,
+        "qty": 1
+      },
+      {
+        "id": 37,
+        "name": "Bun Maska & Jam",
+        "price": 45,
+        "qty": 1
+      }
+    ],
+    "subtotal": 383,
+    "deliveryFee": 0,
+    "discount": 0,
+    "total": 383
+  },
+  {
+    "orderId": "SB-100421",
+    "timestamp": "2026-11-23T00:01:00.000Z",
+    "hour": 0,
+    "isExamWeek": false,
+    "tableSize": 6,
+    "restaurantId": "rest-dhaba",
+    "items": [
+      {
+        "id": 20,
+        "name": "Butter Chicken Boneless",
+        "price": 219,
+        "qty": 1
+      },
+      {
+        "id": 20,
+        "name": "Butter Chicken Boneless",
+        "price": 219,
+        "qty": 1
+      },
+      {
+        "id": 22,
+        "name": "Tandoori Roti Basket (4 pc)",
+        "price": 79,
+        "qty": 1
+      },
+      {
+        "id": 20,
+        "name": "Butter Chicken Boneless",
+        "price": 219,
+        "qty": 1
+      },
+      {
+        "id": 18,
+        "name": "Paneer Butter Masala + 2 Naan",
+        "price": 179,
+        "qty": 1
+      },
+      {
+        "id": 18,
+        "name": "Paneer Butter Masala + 2 Naan",
+        "price": 179,
+        "qty": 1
+      }
+    ],
+    "subtotal": 1094,
+    "deliveryFee": 0,
+    "discount": 164,
+    "total": 930
+  },
+  {
+    "orderId": "SB-100422",
+    "timestamp": "2026-11-28T21:45:00.000Z",
+    "hour": 21,
+    "isExamWeek": false,
+    "tableSize": 3,
+    "restaurantId": "rest-dhaba",
+    "items": [
+      {
+        "id": 21,
+        "name": "Aloo Paratha (2 pc) + Curd",
+        "price": 99,
+        "qty": 1
+      },
+      {
+        "id": 18,
+        "name": "Paneer Butter Masala + 2 Naan",
+        "price": 179,
+        "qty": 1
+      },
+      {
+        "id": 20,
+        "name": "Butter Chicken Boneless",
+        "price": 219,
+        "qty": 1
+      }
+    ],
+    "subtotal": 497,
+    "deliveryFee": 0,
+    "discount": 75,
+    "total": 422
+  },
+  {
+    "orderId": "SB-100423",
+    "timestamp": "2026-12-11T00:19:00.000Z",
+    "hour": 0,
+    "isExamWeek": true,
+    "tableSize": 3,
+    "restaurantId": "rest-dhaba",
+    "items": [
+      {
+        "id": 21,
+        "name": "Aloo Paratha (2 pc) + Curd",
+        "price": 99,
+        "qty": 1
+      },
+      {
+        "id": 22,
+        "name": "Tandoori Roti Basket (4 pc)",
+        "price": 79,
+        "qty": 1
+      },
+      {
+        "id": 18,
+        "name": "Paneer Butter Masala + 2 Naan",
+        "price": 179,
+        "qty": 1
+      }
+    ],
+    "subtotal": 357,
+    "deliveryFee": 0,
+    "discount": 0,
+    "total": 357
+  },
+  {
+    "orderId": "SB-100424",
+    "timestamp": "2026-11-22T22:43:00.000Z",
+    "hour": 22,
+    "isExamWeek": false,
+    "tableSize": 4,
+    "restaurantId": "rest-desserts",
+    "items": [
+      {
+        "id": 41,
+        "name": "Belgian Dark Chocolate Shake",
+        "price": 129,
+        "qty": 1
+      },
+      {
+        "id": 45,
+        "name": "Hostel Celebration Pack (4 Brownies)",
+        "price": 239,
+        "qty": 1
+      },
+      {
+        "id": 41,
+        "name": "Belgian Dark Chocolate Shake",
+        "price": 129,
+        "qty": 1
+      },
+      {
+        "id": 44,
+        "name": "Mango Lassi (300ml)",
+        "price": 79,
+        "qty": 1
+      }
+    ],
+    "subtotal": 576,
+    "deliveryFee": 0,
+    "discount": 86,
+    "total": 490
+  },
+  {
+    "orderId": "SB-100425",
+    "timestamp": "2026-11-25T23:45:00.000Z",
+    "hour": 23,
+    "isExamWeek": false,
+    "tableSize": 3,
+    "restaurantId": "rest-chinese",
+    "items": [
+      {
+        "id": 16,
+        "name": "Veg Manchurian Gravy",
+        "price": 119,
+        "qty": 1
+      },
+      {
+        "id": 13,
+        "name": "Chilli Chicken Dry",
+        "price": 169,
+        "qty": 1
+      },
+      {
+        "id": 12,
+        "name": "Veg Burnt Garlic Fried Rice",
+        "price": 129,
+        "qty": 1
+      }
+    ],
+    "subtotal": 417,
+    "deliveryFee": 0,
+    "discount": 0,
+    "total": 417
+  },
+  {
+    "orderId": "SB-100426",
+    "timestamp": "2026-11-10T00:55:00.000Z",
+    "hour": 0,
+    "isExamWeek": false,
+    "tableSize": 4,
+    "restaurantId": "rest-chai",
+    "items": [
+      {
+        "id": 35,
+        "name": "2AM Espresso Shot (Double)",
+        "price": 79,
+        "qty": 1
+      },
+      {
+        "id": 34,
+        "name": "Strong Filter Cold Coffee",
+        "price": 69,
+        "qty": 1
+      },
+      {
+        "id": 36,
+        "name": "Adrak Chai Flask (4 cups)",
+        "price": 99,
+        "qty": 1
+      },
+      {
+        "id": 36,
+        "name": "Adrak Chai Flask (4 cups)",
+        "price": 99,
+        "qty": 1
+      }
+    ],
+    "subtotal": 346,
+    "deliveryFee": 40,
+    "discount": 0,
+    "total": 386
+  },
+  {
+    "orderId": "SB-100427",
+    "timestamp": "2026-12-06T23:15:00.000Z",
+    "hour": 23,
+    "isExamWeek": false,
+    "tableSize": 3,
+    "restaurantId": "rest-dhaba",
+    "items": [
+      {
+        "id": 18,
+        "name": "Paneer Butter Masala + 2 Naan",
+        "price": 179,
+        "qty": 1
+      },
+      {
+        "id": 21,
+        "name": "Aloo Paratha (2 pc) + Curd",
+        "price": 99,
+        "qty": 1
+      },
+      {
+        "id": 21,
+        "name": "Aloo Paratha (2 pc) + Curd",
+        "price": 99,
+        "qty": 1
+      }
+    ],
+    "subtotal": 377,
+    "deliveryFee": 0,
+    "discount": 0,
+    "total": 377
+  },
+  {
+    "orderId": "SB-100428",
+    "timestamp": "2026-11-18T01:45:00.000Z",
+    "hour": 1,
+    "isExamWeek": true,
+    "tableSize": 6,
+    "restaurantId": "rest-desserts",
+    "items": [
+      {
+        "id": 43,
+        "name": "Oreo Crumble Jar",
+        "price": 119,
+        "qty": 1
+      },
+      {
+        "id": 44,
+        "name": "Mango Lassi (300ml)",
+        "price": 79,
+        "qty": 1
+      },
+      {
+        "id": 40,
+        "name": "Gulab Jamun (2 pc)",
+        "price": 49,
+        "qty": 1
+      },
+      {
+        "id": 45,
+        "name": "Hostel Celebration Pack (4 Brownies)",
+        "price": 239,
+        "qty": 1
+      },
+      {
+        "id": 43,
+        "name": "Oreo Crumble Jar",
+        "price": 119,
+        "qty": 1
+      },
+      {
+        "id": 43,
+        "name": "Oreo Crumble Jar",
+        "price": 119,
+        "qty": 1
+      }
+    ],
+    "subtotal": 724,
+    "deliveryFee": 0,
+    "discount": 109,
+    "total": 615
+  },
+  {
+    "orderId": "SB-100429",
+    "timestamp": "2026-12-17T00:28:00.000Z",
+    "hour": 0,
+    "isExamWeek": true,
+    "tableSize": 4,
+    "restaurantId": "rest-tiffin",
+    "items": [
+      {
+        "id": 11,
+        "name": "Rava Kesari Bath",
+        "price": 59,
+        "qty": 1
+      },
+      {
+        "id": 10,
+        "name": "Filter Coffee Flask (250ml)",
+        "price": 89,
+        "qty": 1
+      },
+      {
+        "id": 9,
+        "name": "Podi Onion Uttapam",
+        "price": 119,
+        "qty": 1
+      },
+      {
+        "id": 10,
+        "name": "Filter Coffee Flask (250ml)",
+        "price": 89,
+        "qty": 1
+      }
+    ],
+    "subtotal": 356,
+    "deliveryFee": 0,
+    "discount": 0,
+    "total": 356
+  },
+  {
+    "orderId": "SB-100430",
+    "timestamp": "2026-12-15T22:50:00.000Z",
+    "hour": 22,
+    "isExamWeek": true,
+    "tableSize": 4,
+    "restaurantId": "rest-chai",
+    "items": [
+      {
+        "id": 36,
+        "name": "Adrak Chai Flask (4 cups)",
+        "price": 99,
+        "qty": 1
+      },
+      {
+        "id": 36,
+        "name": "Adrak Chai Flask (4 cups)",
+        "price": 99,
+        "qty": 1
+      },
+      {
+        "id": 37,
+        "name": "Bun Maska & Jam",
+        "price": 45,
+        "qty": 1
+      },
+      {
+        "id": 39,
+        "name": "Cheese Corn Sandwich",
+        "price": 85,
+        "qty": 1
+      }
+    ],
+    "subtotal": 328,
+    "deliveryFee": 40,
+    "discount": 0,
+    "total": 368
+  },
+  {
+    "orderId": "SB-100431",
+    "timestamp": "2026-12-16T01:28:00.000Z",
+    "hour": 1,
+    "isExamWeek": true,
+    "tableSize": 5,
+    "restaurantId": "rest-desserts",
+    "items": [
+      {
+        "id": 40,
+        "name": "Gulab Jamun (2 pc)",
+        "price": 49,
+        "qty": 1
+      },
+      {
+        "id": 43,
+        "name": "Oreo Crumble Jar",
+        "price": 119,
+        "qty": 1
+      },
+      {
+        "id": 43,
+        "name": "Oreo Crumble Jar",
+        "price": 119,
+        "qty": 1
+      },
+      {
+        "id": 42,
+        "name": "Brownie Fudge Sundae",
+        "price": 149,
+        "qty": 1
+      },
+      {
+        "id": 45,
+        "name": "Hostel Celebration Pack (4 Brownies)",
+        "price": 239,
+        "qty": 1
+      }
+    ],
+    "subtotal": 675,
+    "deliveryFee": 0,
+    "discount": 101,
+    "total": 574
+  },
+  {
+    "orderId": "SB-100432",
+    "timestamp": "2026-11-14T22:58:00.000Z",
+    "hour": 22,
+    "isExamWeek": true,
+    "tableSize": 3,
+    "restaurantId": "rest-pizza",
+    "items": [
+      {
+        "id": 31,
+        "name": "Cheesy Garlic Bread (4 pc)",
+        "price": 99,
+        "qty": 1
+      },
+      {
+        "id": 28,
+        "name": "Margherita Personal (7 in)",
+        "price": 139,
+        "qty": 1
+      },
+      {
+        "id": 32,
+        "name": "Choco Lava Cup",
+        "price": 79,
+        "qty": 1
+      }
+    ],
+    "subtotal": 317,
+    "deliveryFee": 40,
+    "discount": 0,
+    "total": 357
+  },
+  {
+    "orderId": "SB-100433",
+    "timestamp": "2026-12-01T01:34:00.000Z",
+    "hour": 1,
+    "isExamWeek": false,
+    "tableSize": 3,
+    "restaurantId": "rest-rolls",
+    "items": [
+      {
+        "id": 23,
+        "name": "Double Egg Cheese Roll",
+        "price": 89,
+        "qty": 1
+      },
+      {
+        "id": 24,
+        "name": "Paneer Tikka Kathi Roll",
+        "price": 119,
+        "qty": 1
+      },
+      {
+        "id": 24,
+        "name": "Paneer Tikka Kathi Roll",
+        "price": 119,
+        "qty": 1
+      }
+    ],
+    "subtotal": 327,
+    "deliveryFee": 40,
+    "discount": 0,
+    "total": 367
+  },
+  {
+    "orderId": "SB-100434",
+    "timestamp": "2026-12-14T01:12:00.000Z",
+    "hour": 1,
+    "isExamWeek": true,
+    "tableSize": 5,
+    "restaurantId": "rest-desserts",
+    "items": [
+      {
+        "id": 40,
+        "name": "Gulab Jamun (2 pc)",
+        "price": 49,
+        "qty": 1
+      },
+      {
+        "id": 42,
+        "name": "Brownie Fudge Sundae",
+        "price": 149,
+        "qty": 1
+      },
+      {
+        "id": 43,
+        "name": "Oreo Crumble Jar",
+        "price": 119,
+        "qty": 1
+      },
+      {
+        "id": 43,
+        "name": "Oreo Crumble Jar",
+        "price": 119,
+        "qty": 1
+      },
+      {
+        "id": 40,
+        "name": "Gulab Jamun (2 pc)",
+        "price": 49,
+        "qty": 1
+      }
+    ],
+    "subtotal": 485,
+    "deliveryFee": 0,
+    "discount": 73,
+    "total": 412
+  },
+  {
+    "orderId": "SB-100435",
+    "timestamp": "2026-12-06T21:28:00.000Z",
+    "hour": 21,
+    "isExamWeek": false,
+    "tableSize": 6,
+    "restaurantId": "rest-pizza",
+    "items": [
+      {
+        "id": 28,
+        "name": "Margherita Personal (7 in)",
+        "price": 139,
+        "qty": 1
+      },
+      {
+        "id": 30,
+        "name": "Smoked Chicken BBQ (10 in)",
+        "price": 259,
+        "qty": 1
+      },
+      {
+        "id": 28,
+        "name": "Margherita Personal (7 in)",
+        "price": 139,
+        "qty": 1
+      },
+      {
+        "id": 32,
+        "name": "Choco Lava Cup",
+        "price": 79,
+        "qty": 1
+      },
+      {
+        "id": 30,
+        "name": "Smoked Chicken BBQ (10 in)",
+        "price": 259,
+        "qty": 1
+      },
+      {
+        "id": 28,
+        "name": "Margherita Personal (7 in)",
+        "price": 139,
+        "qty": 1
+      }
+    ],
+    "subtotal": 1014,
+    "deliveryFee": 0,
+    "discount": 152,
+    "total": 862
+  },
+  {
+    "orderId": "SB-100436",
+    "timestamp": "2026-12-18T01:31:00.000Z",
+    "hour": 1,
+    "isExamWeek": true,
+    "tableSize": 4,
+    "restaurantId": "rest-rolls",
+    "items": [
+      {
+        "id": 23,
+        "name": "Double Egg Cheese Roll",
+        "price": 89,
+        "qty": 1
+      },
+      {
+        "id": 25,
+        "name": "Chicken Bhuna Wrap",
+        "price": 139,
+        "qty": 1
+      },
+      {
+        "id": 27,
+        "name": "Peri Peri Masala Fries",
+        "price": 89,
+        "qty": 1
+      },
+      {
+        "id": 27,
+        "name": "Peri Peri Masala Fries",
+        "price": 89,
+        "qty": 1
+      }
+    ],
+    "subtotal": 406,
+    "deliveryFee": 0,
+    "discount": 0,
+    "total": 406
+  },
+  {
+    "orderId": "SB-100437",
+    "timestamp": "2026-12-12T22:51:00.000Z",
+    "hour": 22,
+    "isExamWeek": true,
+    "tableSize": 3,
+    "restaurantId": "rest-desserts",
+    "items": [
+      {
+        "id": 42,
+        "name": "Brownie Fudge Sundae",
+        "price": 149,
+        "qty": 1
+      },
+      {
+        "id": 44,
+        "name": "Mango Lassi (300ml)",
+        "price": 79,
+        "qty": 1
+      },
+      {
+        "id": 44,
+        "name": "Mango Lassi (300ml)",
+        "price": 79,
+        "qty": 1
+      }
+    ],
+    "subtotal": 307,
+    "deliveryFee": 40,
+    "discount": 0,
+    "total": 347
+  },
+  {
+    "orderId": "SB-100438",
+    "timestamp": "2026-11-29T00:21:00.000Z",
+    "hour": 0,
+    "isExamWeek": false,
+    "tableSize": 5,
+    "restaurantId": "rest-chinese",
+    "items": [
+      {
+        "id": 17,
+        "name": "Study Group Momo Platter (16 pc)",
+        "price": 199,
+        "qty": 1
+      },
+      {
+        "id": 14,
+        "name": "Steamed Paneer Momos (8 pc)",
+        "price": 109,
+        "qty": 1
+      },
+      {
+        "id": 16,
+        "name": "Veg Manchurian Gravy",
+        "price": 119,
+        "qty": 1
+      },
+      {
+        "id": 12,
+        "name": "Veg Burnt Garlic Fried Rice",
+        "price": 129,
+        "qty": 1
+      },
+      {
+        "id": 17,
+        "name": "Study Group Momo Platter (16 pc)",
+        "price": 199,
+        "qty": 1
+      }
+    ],
+    "subtotal": 755,
+    "deliveryFee": 0,
+    "discount": 113,
+    "total": 642
+  },
+  {
+    "orderId": "SB-100439",
+    "timestamp": "2026-11-13T00:09:00.000Z",
+    "hour": 0,
+    "isExamWeek": false,
+    "tableSize": 6,
+    "restaurantId": "rest-rolls",
+    "items": [
+      {
+        "id": 25,
+        "name": "Chicken Bhuna Wrap",
+        "price": 139,
+        "qty": 1
+      },
+      {
+        "id": 23,
+        "name": "Double Egg Cheese Roll",
+        "price": 89,
+        "qty": 1
+      },
+      {
+        "id": 26,
+        "name": "Crispy Aloo Patty Roll",
+        "price": 69,
+        "qty": 1
+      },
+      {
+        "id": 23,
+        "name": "Double Egg Cheese Roll",
+        "price": 89,
+        "qty": 1
+      },
+      {
+        "id": 23,
+        "name": "Double Egg Cheese Roll",
+        "price": 89,
+        "qty": 1
+      },
+      {
+        "id": 25,
+        "name": "Chicken Bhuna Wrap",
+        "price": 139,
+        "qty": 1
+      }
+    ],
+    "subtotal": 614,
+    "deliveryFee": 0,
+    "discount": 92,
+    "total": 522
+  }
+]
