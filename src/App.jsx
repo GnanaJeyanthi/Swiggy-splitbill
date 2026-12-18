@@ -20,6 +20,9 @@ import InsightsPage from './pages/InsightsPage';
 import WhySwiggyPage from './pages/WhySwiggyPage';
 import PilotPage from './pages/PilotPage';
 import { INITIAL_MEMBERS, addMemberSafe, clampQty } from './data/tableState';
+import LOCAL_RESTAURANTS from '../data/restaurants.json';
+import LOCAL_MENU from '../data/menu.json';
+import LOCAL_SURVEY from '../data/survey.json';
 
 const NAV_ITEMS = [
   { id: 'landing', label: 'Home', icon: Home },
@@ -139,11 +142,14 @@ export default function App() {
         const rData = await rRes.json();
         const mData = await mRes.json();
         const sData = await sRes.json();
-        setRestaurants(rData.restaurants || []);
-        setMenu(mData.items || []);
-        setSurvey(sData);
+        setRestaurants(rData.restaurants || LOCAL_RESTAURANTS);
+        setMenu(mData.items || LOCAL_MENU);
+        setSurvey(sData?.questions ? sData : LOCAL_SURVEY);
         setIsLiveMcp(rData.source === 'mcp' || mData.source === 'mcp');
       } catch {
+        setRestaurants(LOCAL_RESTAURANTS);
+        setMenu(LOCAL_MENU);
+        setSurvey(LOCAL_SURVEY);
         setIsLiveMcp(false);
       }
     }
